@@ -1,0 +1,28 @@
+.main {
+  height: 40vh;
+
+}
+
+@media (min-width: 299px) {
+  .main {
+    background-color: blue;
+  }
+}
+
+@media (min-width: 400px) and (max-width: 599px) {
+  .main {
+    background-color: red;
+  }
+}
+
+@media (min-width: 300px) and (max-width: 399px) {
+  .main {
+    background-color: rgb(255, 25, 182);
+  }
+}
+
+@media (max-width: 299px) {
+  .main {
+    background-color: green;
+  }
+}
